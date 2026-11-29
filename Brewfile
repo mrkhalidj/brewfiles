@@ -22,7 +22,6 @@ cask "localsend" if OS.mac?
 flatpak "org.localsend.localsend_app" if OS.linux?
 
 ## CODE EDITOR
-cask "zed"
 cask "visual-studio-code"
 vscode "vscodevim.vim"
 brew "neovim"
@@ -89,4 +88,5 @@ if OS.mac?
   brew "wget"
   brew "cocoapods" # Flutter iOS simulation
   cask "docker-desktop"
+  cask "lunar"
 end
