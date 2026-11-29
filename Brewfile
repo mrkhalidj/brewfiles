@@ -23,6 +23,8 @@ flatpak "org.localsend.localsend_app" if OS.linux?
 
 ## CODE EDITOR
 cask "zed"
+cask "visual-studio-code"
+vscode "vscodevim.vim"
 brew "neovim"
 
 ## VIDEO CONFERENCE
