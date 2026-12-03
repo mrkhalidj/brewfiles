@@ -24,6 +24,7 @@ flatpak "org.localsend.localsend_app" if OS.linux?
 ## CODE EDITOR
 cask "visual-studio-code"
 vscode "vscodevim.vim"
+vscode "github.vscode-github-actions"
 brew "neovim"
 
 ## VIDEO CONFERENCE
@@ -78,6 +79,9 @@ cask "affinity" if OS.mac?
 cask "sweet-home3d" if OS.mac?
 flatpak "com.sweethome3d.Sweethome3d" if OS.linux?
 
+## CONTAINERS
+brew "podman"
+
 ## OTHER TOOLS
 brew "btop"
 brew "gh"
@@ -87,6 +91,6 @@ if OS.mac?
   brew "git"
   brew "wget"
   brew "cocoapods" # Flutter iOS simulation
-  cask "docker-desktop"
   cask "lunar"
+  cask "caffeine"
 end
