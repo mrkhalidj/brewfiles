@@ -70,7 +70,7 @@ brew "tailscale" if OS.linux? # add Tailscale QS for UI
 cask "utm" if OS.mac?
 
 ## ISO FLASHER
-cask "balenaetcher" if OS.mac?
+cask "etcher" if OS.mac?
 
 ## IMAGE EDITOR
 cask "affinity" if OS.mac?
