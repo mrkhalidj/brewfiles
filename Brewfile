@@ -43,6 +43,8 @@ cask "claude-code"
 brew "rtk"
 brew "openspec"
 cask "hermes-desktop" if OS.mac?
+brew "llmfit"
+brew "ollama"
 
 ## DEV TOOLS
 brew "mise"
