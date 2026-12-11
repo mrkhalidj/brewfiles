@@ -46,7 +46,6 @@ cask "hermes-desktop" if OS.mac?
 
 ## DEV TOOLS
 brew "mise"
-# brew "graphviz"
 cask "android-platform-tools"
 
 ## VIDEO PLAYER
