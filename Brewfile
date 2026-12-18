@@ -40,7 +40,7 @@ brew "starship"
 
 ## AI
 cask "claude-code"
-cask "opencode"
+brew "opencode"
 brew "rtk"
 brew "openspec"
 cask "hermes-desktop" if OS.mac?
