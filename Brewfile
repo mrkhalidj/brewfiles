@@ -39,7 +39,7 @@ brew "fish"
 brew "starship"
 
 ## AI
-cask "claude-code"
+# cask "claude-code"
 brew "opencode"
 brew "rtk"
 brew "openspec"
